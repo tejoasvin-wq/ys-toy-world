@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YS Toy World | Curated Toys in Bargur, Krishnagiri</title>
+  <meta name="description" content="YS Toy World in Bargur, Krishnagiri, Tamil Nadu. Shop educational, plush, RC, and outdoor toys with location-based delivery and online or Cash on Delivery payment options.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Top Store Notice -->
+  <div class="top-banner">
+    <div class="container top-banner-inner">
+      <p>
+        <strong>YS Toy World</strong> · Bargur, Krishnagiri, Tamil Nadu
+      </p>
+      <p class="top-banner-contact">
+        <span>Owner: Yuvaraj S</span>
+        <span aria-hidden="true">·</span>
+        <a href="https://wa.me/917200809059" target="_blank" rel="noopener noreferrer">WhatsApp: +91 7200809059</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button
+        id="drawer-open"
+        type="button"
+        class="icon-btn mobile-menu-btn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="#top" class="brand-logo" id="top">
+        <span class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="10" fill="#EA583C"></rect>
+            <circle cx="13" cy="14" r="4" fill="#FDE047"></circle>
+            <rect x="19" y="10" width="8" height="8" rx="2" fill="#FFFFFF"></rect>
+            <path d="M10 24C12.5 27 23.5 27 26 24" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">YS Toy World</span>
+          <span class="brand-sub">Bargur · Krishnagiri</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#catalog">Toy Catalog</a></li>
+          <li><a href="#delivery-payments">Delivery &amp; Payments</a></li>
+          <li><a href="#about">About Store</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/917200809059" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm header-wa-btn">
+          Chat on WhatsApp
+        </a>
+        <button type="button" id="open-cart-btn" class="btn btn-primary cart-trigger" aria-label="Open shopping cart">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span>Cart</span>
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (native <dialog> + scroll-snap swipe) -->
+  <dialog class="Drawer" id="mobile-drawer" aria-label="Navigation menu">
+    <div class="Drawer-scroller">
+      <nav class="Drawer-sheet" aria-label="Mobile">
+        <div class="Drawer-header">
+          <span class="Drawer-title">YS Toy World</span>
+          <button id="drawer-close" type="button" class="icon-btn" aria-label="Close navigation menu" autofocus>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="Drawer-links">
+          <li><a href="#catalog" class="drawer-nav-link">Toy Catalog</a></li>
+          <li><a href="#delivery-payments" class="drawer-nav-link">Delivery &amp; Payments</a></li>
+          <li><a href="#about" class="drawer-nav-link">About Store</a></li>
+          <li><a href="#faq" class="drawer-nav-link">FAQ</a></li>
+          <li><a href="#contact" class="drawer-nav-link">Contact &amp; Location</a></li>
+        </ul>
+        <div class="Drawer-footer">
+          <p class="Drawer-meta">Owned by <strong>Yuvaraj S</strong><br>Bargur, Krishnagiri, TN</p>
+          <a href="https://wa.me/917200809059" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+            WhatsApp +91 7200809059
+          </a>
+        </div>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill-badge">Serving Bargur, Krishnagiri &amp; Beyond</span>
+          <h1>Playful Moments Start at <span class="highlight-text">YS Toy World</span></h1>
+          <p class="hero-lead">
+            Discover safe, joyful, and mind-sparking toys for every age — from wooden Montessori kits and cuddly plushies to RC racers and family board games. Locally curated by <strong>Yuvaraj S</strong> in Bargur, Krishnagiri.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#catalog" class="btn btn-primary btn-lg">Explore Toys</a>
+            <a href="#delivery-payments" class="btn btn-secondary btn-lg">Check Delivery &amp; COD</a>
+          </div>
+          <ul class="hero-trust-list">
+            <li>
+              <span class="trust-dot" aria-hidden="true"></span>
+              Location-based delivery rates
+            </li>
+            <li>
+              <span class="trust-dot" aria-hidden="true"></span>
+              Online Payment &amp; COD (by area)
+            </li>
+            <li>
+              <span class="trust-dot" aria-hidden="true"></span>
+              Direct WhatsApp order help
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-showcase-card">
+            <div class="showcase-grid">
+              <div class="mini-toy-tile tile-coral">
+                <svg viewBox="0 0 80 80" width="68" height="68" fill="none">
+                  <rect x="18" y="28" width="44" height="36" rx="8" fill="#FFFFFF"></rect>
+                  <rect x="26" y="18" width="12" height="12" rx="3" fill="#FDE047"></rect>
+                  <rect x="42" y="18" width="12" height="12" rx="3" fill="#38BDF8"></rect>
+                  <circle cx="32" cy="46" r="5" fill="#EA583C"></circle>
+                  <circle cx="48" cy="46" r="5" fill="#0F766E"></circle>
+                </svg>
+                <span>STEM Blocks</span>
+              </div>
+              <div class="mini-toy-tile tile-gold">
+                <svg viewBox="0 0 80 80" width="68" height="68" fill="none">
+                  <circle cx="40" cy="42" r="20" fill="#B45309"></circle>
+                  <circle cx="24" cy="24" r="8" fill="#B45309"></circle>
+                  <circle cx="56" cy="24" r="8" fill="#B45309"></circle>
+                  <circle cx="40" cy="47" r="10" fill="#FDE68A"></circle>
+                  <circle cx="34" cy="37" r="2.5" fill="#1F2430"></circle>
+                  <circle cx="46" cy="37" r="2.5" fill="#1F2430"></circle>
+                  <ellipse cx="40" cy="44" rx="4" ry="3" fill="#1F2430"></ellipse>
+                </svg>
+                <span>Soft Plushies</span>
+              </div>
+              <div class="mini-toy-tile tile-teal">
+                <svg viewBox="0 0 80 80" width="68" height="68" fill="none">
+                  <path d="M16 46L24 30H54L64 46V56H16V46Z" fill="#FFFFFF"></path>
+                  <path d="M27 33H51L57 44H22L27 33Z" fill="#BAE6FD"></path>
+                  <circle cx="26" cy="56" r="8" fill="#1F2430"></circle>
+                  <circle cx="26" cy="56" r="3.5" fill="#E5E7EB"></circle>
+                  <circle cx="54" cy="56" r="8" fill="#1F2430"></circle>
+                  <circle cx="54" cy="56" r="3.5" fill="#E5E7EB"></circle>
+                </svg>
+                <span>RC Racers</span>
+              </div>
+              <div class="mini-toy-tile tile-sky">
+                <svg viewBox="0 0 80 80" width="68" height="68" fill="none">
+                  <rect x="16" y="18" width="48" height="44" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"></rect>
+                  <rect x="24" y="26" width="14" height="14" rx="3" fill="#EA583C"></rect>
+                  <rect x="42" y="26" width="14" height="14" rx="3" fill="#F5A623"></rect>
+                  <rect x="24" y="42" width="14" height="14" rx="3" fill="#0F766E"></rect>
+                  <rect x="42" y="42" width="14" height="14" rx="3" fill="#38BDF8"></rect>
+                </svg>
+                <span>Board Games</span>
+              </div>
+            </div>
+            <div class="hero-location-pill">
+              <span>📍 Bargur, Krishnagiri, TN</span>
+              <strong>Same-day local dispatch</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Highlights -->
+    <section class="highlights-strip" aria-label="Store benefits">
+      <div class="container highlights-grid">
+        <article class="highlight-item">
+          <div class="highlight-icon" aria-hidden="true">🧸</div>
+          <div>
+            <h2>Kid-Safe &amp; Tested</h2>
+            <p>Smooth edges, non-toxic finishes, and age-labeled toys for worry-free play.</p>
+          </div>
+        </article>
+        <article class="highlight-item">
+          <div class="highlight-icon" aria-hidden="true">🚚</div>
+          <div>
+            <h2>Location-Based Delivery</h2>
+            <p>Fast local delivery in Bargur &amp; Krishnagiri, plus courier shipping across India.</p>
+          </div>
+        </article>
+        <article class="highlight-item">
+          <div class="highlight-icon" aria-hidden="true">💳</div>
+          <div>
+            <h2>Online + Cash on Delivery</h2>
+            <p>Pay via UPI/Online anywhere, or choose COD in eligible Tamil Nadu delivery zones.</p>
+          </div>
+        </article>
+        <article class="highlight-item">
+          <div class="highlight-icon" aria-hidden="true">🎁</div>
+          <div>
+            <h2>Birthday &amp; Return Gifts</h2>
+            <p>Gift wrapping and bulk party packs available directly via WhatsApp inquiry.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Toy Catalog Section -->
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Curated Collection</span>
+            <h2>Shop Our Toy World</h2>
+          </div>
+          <p class="section-sub">Filter by age, category, or search for your child's next favorite toy.</p>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <search class="catalog-controls" aria-label="Filter toys">
+          <form id="filter-form" class="filter-bar">
+            <div class="search-field-wrap">
+              <label for="toy-search" class="visually-hidden">Search toys</label>
+              <input
+                type="search"
+                id="toy-search"
+                name="q"
+                placeholder="Search blocks, teddy, RC car, puzzles..."
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+              >
+            </div>
+
+            <div class="select-wrap">
+              <label for="age-filter">Age Group</label>
+              <select id="age-filter" name="age">
+                <option value="all">All Ages</option>
+                <option value="0-2">0–2 Years</option>
+                <option value="3-5">3–5 Years</option>
+                <option value="6-8">6–8 Years</option>
+                <option value="9+">9+ Years</option>
+              </select>
+            </div>
+
+            <div class="select-wrap">
+              <label for="sort-select">Sort By</label>
+              <select id="sort-select" name="sort">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A–Z</option>
+              </select>
+            </div>
+          </form>
+
+          <div class="category-pills" role="group" aria-label="Toy categories">
+            <button type="button" class="pill-btn is-active" data-category="all" aria-pressed="true">All Toys</button>
+            <button type="button" class="pill-btn" data-category="stem" aria-pressed="false">Building &amp; STEM</button>
+            <button type="button" class="pill-btn" data-category="plush" aria-pressed="false">Soft &amp; Plush</button>
+            <button type="button" class="pill-btn" data-category="vehicles" aria-pressed="false">RC &amp; Vehicles</button>
+            <button type="button" class="pill-btn" data-category="games" aria-pressed="false">Puzzles &amp; Games</button>
+            <button type="button" class="pill-btn" data-category="outdoor" aria-pressed="false">Outdoor &amp; Active</button>
+            <button type="button" class="pill-btn" data-category="toddler" aria-pressed="false">Baby &amp; Toddler</button>
+          </div>
+        </search>
+
+        <div class="catalog-meta-row">
+          <p id="results-count" class="results-count" aria-live="polite">Showing 12 toys</p>
+          <button type="button" id="reset-filters-btn" class="btn-link" hidden>Reset filters</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="product-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+
+        <div id="empty-catalog" class="empty-state" hidden>
+          <h3>No matching toys found</h3>
+          <p>Try clearing a filter or searching another toy keyword.</p>
+          <button type="button" id="empty-reset-btn" class="btn btn-primary">Show All Toys</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location-Based Delivery & Payment Checker -->
+    <section id="delivery-payments" class="delivery-section">
+      <div class="container delivery-grid">
+        <div class="delivery-info">
+          <span class="eyebrow">Smart Local Fulfillment</span>
+          <h2>Delivery &amp; Payment Options Based on Your Location</h2>
+          <p>
+            Delivery speed, shipping fees, and <strong>Cash on Delivery (COD)</strong> eligibility depend on your delivery location. Enter your 6-digit PIN code or pick a nearby area to preview your exact terms before checkout.
+          </p>
+
+          <form id="location-checker-form" class="pin-checker-form">
+            <div class="field">
+              <label for="checker-pin">Enter 6-digit PIN Code</label>
+              <span id="checker-pin-hint" class="hint">Example: 635104 for Bargur, 635001 for Krishnagiri</span>
+              <div class="pin-input-row">
+                <input
+                  type="text"
+                  id="checker-pin"
+                  name="pin"
+                  inputmode="numeric"
+                  autocomplete="postal-code"
+                  maxlength="6"
+                  pattern="\d{6}"
+                  placeholder="635104"
+                  aria-describedby="checker-pin-hint"
+                  data-error="checker-pin-error"
+                  required
+                >
+                <button type="submit" class="btn btn-primary">Check Location</button>
+              </div>
+              <div id="checker-pin-error" class="error-msg">
+                <span role="img" aria-label="Error">⚠</span> Please enter a valid 6-digit Indian PIN code.
+              </div>
+            </div>
+          </form>
+
+          <div class="quick-pins" aria-label="Quick location presets">
+            <span class="quick-pins-label">Quick check:</span>
+            <button type="button" class="chip-btn" data-pin="635104">Bargur (635104)</button>
+            <button type="button" class="chip-btn" data-pin="635001">Krishnagiri (635001)</button>
+            <button type="button" class="chip-btn" data-pin="635109">Hosur (635109)</button>
+            <button type="button" class="chip-btn" data-pin="600001">Chennai (600001)</button>
+            <button type="button" class="chip-btn" data-pin="560001">Bengaluru (560001)</button>
+          </div>
+
+          <div id="checker-result" class="checker-result-card" aria-live="polite">
+            <!-- Populated by app.js with active location summary -->
+          </div>
+        </div>
+
+        <div class="zones-panel">
+          <h3>Regional Service Matrix</h3>
+          <div class="zone-cards">
+            <article class="zone-card">
+              <div class="zone-card-head">
+                <span class="zone-badge zone-local">Zone 1 · Bargur Local</span>
+                <strong>Same / Next Day</strong>
+              </div>
+              <p>Bargur town &amp; immediate surroundings (635104).</p>
+              <ul>
+                <li>Delivery fee: <strong>₹30</strong> (Free over ₹499)</li>
+                <li>Payments: <strong>Online Payment + Cash on Delivery</strong></li>
+              </ul>
+            </article>
+
+            <article class="zone-card">
+              <div class="zone-card-head">
+                <span class="zone-badge zone-district">Zone 2 · Krishnagiri District</span>
+                <strong>1–2 Days</strong>
+              </div>
+              <p>Krishnagiri, Hosur, Pochampalli, Kaveripattinam, Uthangarai &amp; nearby PINs.</p>
+              <ul>
+                <li>Delivery fee: <strong>₹60</strong> (Free over ₹999)</li>
+                <li>Payments: <strong>Online Payment + Cash on Delivery</strong></li>
+              </ul>
+            </article>
+
+            <article class="zone-card">
+              <div class="zone-card-head">
+                <span class="zone-badge zone-regional">Zone 3 · Tamil Nadu &amp; Borders</span>
+                <strong>2–4 Days</strong>
+              </div>
+              <p>Dharmapuri, Salem, Vellore, Chennai, Bengaluru &amp; nearby metro hubs.</p>
+              <ul>
+                <li>Delivery fee: <strong>₹90</strong> (Free over ₹1,499)</li>
+                <li>Payments: <strong>Online Payment</strong> (COD up to ₹2,500 on select PINs)</li>
+              </ul>
+            </article>
+
+            <article class="zone-card">
+              <div class="zone-card-head">
+                <span class="zone-badge zone-national">Zone 4 · Rest of India</span>
+                <strong>4–7 Days</strong>
+              </div>
+              <p>All other serviceable Indian PIN codes via tracked courier.</p>
+              <ul>
+                <li>Delivery fee: <strong>₹130</strong> (Free over ₹2,499)</li>
+                <li>Payments: <strong>Online Payment (UPI / Card / NetBanking)</strong></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Store Section -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-card">
+          <span class="eyebrow">Local &amp; Trusted</span>
+          <h2>About YS Toy World</h2>
+          <p>
+            Founded and managed by <strong>Yuvaraj S</strong> in <strong>Bargur, Krishnagiri, Tamil Nadu</strong>, YS Toy World brings handpicked, durable, and imagination-boosting toys directly to families. Whether you are shopping for a toddler's first wooden sorter, a birthday gift in Krishnagiri, or a STEM robotics kit shipped across Tamil Nadu, we keep ordering simple, transparent, and personal.
+          </p>
+          <dl class="owner-stats">
+            <div>
+              <dt>Owner</dt>
+              <dd>Yuvaraj S</dd>
+            </div>
+            <div>
+              <dt>Home Base</dt>
+              <dd>Bargur, Krishnagiri, TN</dd>
+            </div>
+            <div>
+              <dt>Order Channels</dt>
+              <dd>Cart Checkout · WhatsApp · Email</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="gift-banner">
+          <h3>Planning a Birthday or School Event?</h3>
+          <p>
+            Need bulk return gifts or curated age-wise toy hampers in Bargur or Krishnagiri? Message Yuvaraj directly on WhatsApp for custom bundle pricing and quick delivery scheduling.
+          </p>
+          <a
+            href="https://wa.me/917200809059?text=Hello%20Yuvaraj%2C%20I%20would%20like%20to%20inquire%20about%20bulk%20%2F%20birthday%20toy%20orders%20from%20YS%20Toy%20World."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Inquire for Bulk / Gifts
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (Exclusive Native Accordion) -->
+    <section id="faq" class="faq-section" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="section-head center-head">
+          <span class="eyebrow">Helpful Answers</span>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>How does delivery work based on my location?</summary>
+            <p>
+              Orders in Bargur (635104) qualify for same-day or next-day local delivery. Krishnagiri district orders arrive in 1–2 business days, and Tamil Nadu / neighboring states take 2–4 business days. Rest of India courier delivery takes 4–7 business days.
+            </p>
+          </details>
+
+          <details name="faq">
+            <summary>Which locations are eligible for Cash on Delivery (COD)?</summary>
+            <p>
+              Cash on Delivery is available across Bargur and Krishnagiri district (Zone 1 &amp; Zone 2), as well as select Tamil Nadu / Bengaluru metro PIN codes up to ₹2,500. For other locations across India, Online Payment (UPI, Card, or NetBanking) is required.
+            </p>
+          </details>
+
+          <details name="faq">
+            <summary>How do I pay online when placing an order?</summary>
+            <p>
+              When you choose Online Payment during checkout, your order summary is sent directly to Yuvaraj S via WhatsApp or Email, and you receive an instant UPI / QR payment link to confirm dispatch.
+            </p>
+          </details>
+
+          <details name="faq">
+            <summary>Can I request gift wrapping or check toy availability in Bargur?</summary>
+            <p>
+              Yes! You can add gift notes during checkout or message us anytime on WhatsApp at +91 7200809059 or email yyuva6314@gmail.com.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-head center-head">
+          <span class="eyebrow">Get In Touch</span>
+          <h2>Visit or Message YS Toy World</h2>
+          <p class="section-sub">Have a question about a toy, delivery time, or payment option? Reach out directly.</p>
+        </div>
+
+        <div class="contact-cards">
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true">💬</div>
+            <h3>WhatsApp Orders &amp; Support</h3>
+            <p>+91 7200809059</p>
+            <a href="https://wa.me/917200809059" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              Message on WhatsApp
+            </a>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true">✉️</div>
+            <h3>Email Us</h3>
+            <p>yyuva6314@gmail.com</p>
+            <a href="mailto:yyuva6314@gmail.com?subject=Inquiry%20-%20YS%20Toy%20World" class="btn btn-outline btn-sm">
+              Send an Email
+            </a>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true">📍</div>
+            <h3>Store Location</h3>
+            <p>Bargur, Krishnagiri,<br>Tamil Nadu, India</p>
+            <span class="owner-tag">Owner: Yuvaraj S</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">YS Toy World</p>
+        <p class="footer-meta">Owner: Yuvaraj S · Bargur, Krishnagiri, Tamil Nadu, India</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://wa.me/917200809059" target="_blank" rel="noopener noreferrer">WhatsApp: +91 7200809059</a>
+        <a href="mailto:yyuva6314@gmail.com">yyuva6314@gmail.com</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> YS Toy World. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Quick View Product Modal (<dialog>) -->
+  <dialog id="quick-view-dialog" class="modal-dialog quick-view-modal" closedby="any" aria-labelledby="qv-title">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <span id="qv-category" class="eyebrow">Category</span>
+        <form method="dialog">
+          <button type="submit" value="close" class="icon-btn" aria-label="Close product details" autofocus>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="qv-body">
+        <div id="qv-visual" class="qv-visual"></div>
+        <div class="qv-details">
+          <h1 id="qv-title" class="qv-title">Toy Title</h1>
+          <div class="qv-badges">
+            <span id="qv-age" class="tag-badge">Ages 3+</span>
+            <span id="qv-stock" class="stock-badge">In Stock</span>
+          </div>
+          <p id="qv-price" class="qv-price">₹0</p>
+          <p id="qv-desc" class="qv-desc"></p>
+          <ul id="qv-highlights" class="qv-highlights"></ul>
+          <div class="qv-actions">
+            <button type="button" id="qv-add-btn" class="btn btn-primary btn-lg">Add to Cart</button>
+            <a id="qv-wa-link" href="https://wa.me/917200809059" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Ask on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Cart & Checkout Modal (<dialog>) -->
+  <dialog id="cart-dialog" class="modal-dialog cart-modal" closedby="any" aria-labelledby="cart-dialog-title">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <h1 id="cart-dialog-title" class="modal-title">Your Toy Cart</h1>
+        <form method="dialog">
+          <button type="submit" value="close" class="icon-btn" aria-label="Close cart and checkout" autofocus>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <div id="cart-view" class="cart-layout">
+        <div id="cart-items-container" class="cart-items-pane">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div id="cart-checkout-pane" class="cart-checkout-pane">
+          <div class="summary-box">
+            <h2>Order Summary</h2>
+            <dl class="summary-rows">
+              <div>
+                <dt>Items Subtotal</dt>
+                <dd id="summary-subtotal">₹0</dd>
+              </div>
+              <div>
+                <dt>Delivery (<span id="summary-zone-label">Check PIN</span>)</dt>
+                <dd id="summary-delivery">Calculated below</dd>
+              </div>
+              <div class="summary-total">
+                <dt>Estimated Total</dt>
+                <dd id="summary-total">₹0</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form id="checkout-form" class="checkout-form">
+            <h3>Delivery &amp; Payment Details</h3>
+
+            <div class="field">
+              <label for="cust-name">Full Name <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="cust-name"
+                name="fullName"
+                autocomplete="name"
+                required
+                placeholder="e.g., Karthik R"
+                data-error="cust-name-error"
+              >
+              <div id="cust-name-error" class="error-msg">
+                <span role="img" aria-label="Error">⚠</span> Please enter your full name.
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="cust-phone">Phone / WhatsApp <span aria-hidden="true">*</span></label>
+                <span id="cust-phone-hint" class="hint">10-digit Indian mobile number</span>
+                <input
+                  type="tel"
+                  id="cust-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  pattern="[0-9+\-\s]{10,15}"
+                  required
+                  placeholder="9876543210"
+                  aria-describedby="cust-phone-hint"
+                  data-error="cust-phone-error"
+                >
+                <div id="cust-phone-error" class="error-msg">
+                  <span role="img" aria-label="Error">⚠</span> Enter a valid 10-digit phone number.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cust-email">Email Address</label>
+                <span id="cust-email-hint" class="hint">Optional for order copy</span>
+                <input
+                  type="email"
+                  id="cust-email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  aria-describedby="cust-email-hint"
+                  data-error="cust-email-error"
+                >
+                <div id="cust-email-error" class="error-msg">
+                  <span role="img" aria-label="Error">⚠</span> Enter an email address like you@example.com.
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="cust-zone">Delivery Area <span aria-hidden="true">*</span></label>
+                <select id="cust-zone" name="zone" required data-error="cust-zone-error">
+                  <option value="" disabled selected>Select delivery area...</option>
+                  <option value="bargur">Bargur Local (Krishnagiri)</option>
+                  <option value="krishnagiri">Krishnagiri District (Hosur, etc.)</option>
+                  <option value="tamilnadu">Tamil Nadu / Bengaluru</option>
+                  <option value="india">Rest of India</option>
+                </select>
+                <div id="cust-zone-error" class="error-msg">
+                  <span role="img" aria-label="Error">⚠</span> Please select your delivery area.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cust-pin">PIN Code <span aria-hidden="true">*</span></label>
+                <span id="cust-pin-hint" class="hint">Determines delivery fee &amp; COD</span>
+                <input
+                  type="text"
+                  id="cust-pin"
+                  name="postalCode"
+                  inputmode="numeric"
+                  autocomplete="postal-code"
+                  maxlength="6"
+                  pattern="\d{6}"
+                  required
+                  placeholder="635104"
+                  aria-describedby="cust-pin-hint"
+                  data-error="cust-pin-error"
+                >
+                <div id="cust-pin-error" class="error-msg">
+                  <span role="img" aria-label="Error">⚠</span> Enter a valid 6-digit PIN code.
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="cust-address">Full Delivery Address <span aria-hidden="true">*</span></label>
+              <textarea
+                id="cust-address"
+                name="address"
+                rows="3"
+                autocomplete="street-address"
+                required
+                placeholder="Door No., Street, Landmark, Town / City"
+                data-error="cust-address-error"
+              ></textarea>
+              <div id="cust-address-error" class="error-msg">
+                <span role="img" aria-label="Error">⚠</span> Please enter your complete delivery address.
+              </div>
+            </div>
+
+            <fieldset class="payment-fieldset">
+              <legend>Payment Method <span aria-hidden="true">*</span></legend>
+              <p id="payment-eligibility-note" class="payment-note">
+                Choose your location or PIN code above to check Cash on Delivery eligibility.
+              </p>
+
+              <div class="radio-option">
+                <input type="radio" id="pay-online" name="paymentMethod" value="Online Payment (UPI / Card / NetBanking)" checked required>
+                <label for="pay-online">
+                  <strong>Online Payment (UPI / QR / Card)</strong>
+                  <span>Available for all locations across India</span>
+                </label>
+              </div>
+
+              <div class="radio-option" id="cod-option-wrap">
+                <input type="radio" id="pay-cod" name="paymentMethod" value="Cash on Delivery (COD)">
+                <label for="pay-cod">
+                  <strong>Cash on Delivery (COD)</strong>
+                  <span id="cod-subtext">Available in Bargur, Krishnagiri &amp; eligible TN PINs</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="cust-notes">Gift Wrap or Delivery Note (Optional)</label>
+              <input type="text" id="cust-notes" name="notes" placeholder="e.g., Birthday gift wrap, deliver after 5 PM">
+            </div>
+
+            <button type="submit" id="place-order-btn" class="btn btn-primary btn-lg btn-full">
+              Confirm Order Details
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Order Confirmation State (hidden until submitted) -->
+      <div id="order-confirmation-view" class="order-confirmation" hidden>
+        <div class="confirmation-badge" aria-hidden="true">✓</div>
+        <h2>Order Ready to Send!</h2>
+        <p class="confirmation-sub">
+          Order Reference: <strong id="conf-order-id">YS-0000</strong>
+        </p>
+        <pre id="conf-summary-text" class="order-receipt" tabindex="0" role="region" aria-label="Order summary text"></pre>
+        <p class="dispatch-hint">
+          Send your order directly to owner <strong>Yuvaraj S</strong> via WhatsApp or Email to finalize dispatch:
+        </p>
+        <div class="confirmation-actions">
+          <a id="conf-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            Send Order on WhatsApp (+91 7200809059)
+          </a>
+          <a id="conf-email-btn" href="#" class="btn btn-secondary">
+            Send via Email (yyuva6314@gmail.com)
+          </a>
+          <button type="button" id="conf-copy-btn" class="btn btn-outline">Copy Order Summary</button>
+          <button type="button" id="conf-new-order-btn" class="btn-link">Clear Cart &amp; Continue Shopping</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast Status Popover / Polite Region -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
